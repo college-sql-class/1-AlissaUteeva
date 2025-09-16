@@ -1,5 +1,3 @@
--- В этом файле вы пишете свои SQL-запросы
--- Например:
-
--- UPDATE где SET что WHERE условие;
--- DELETE FROM где WHERE условие;
+-- UPDATE id=1 SET name=Alice_updated;
+-- UPDATE id=1 SET age=22
+-- DELETE id=2
